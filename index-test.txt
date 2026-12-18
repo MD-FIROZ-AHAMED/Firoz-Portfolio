@@ -1,0 +1,465 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Personal portfolio website of Md. Firoz Ahamed, CSE student and aspiring software developer.">
+  <title>Md. Firoz Ahamed | Software Developer</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <div class="hero-shell" id="home">
+    <div class="container">
+      <nav class="navbar navbar-expand-lg navbar-dark">
+        <a class="logo" href="#home"><span>&lt;</span>FA<span>/&gt;</span></a>
+        <button class="navbar-toggler ms-auto" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar"
+          aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation"><span
+            class="navbar-toggler-icon"></span></button>
+        <div class="collapse navbar-collapse" id="mainNavbar">
+          <ul class="navbar-nav ms-auto align-items-lg-center">
+            <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+            <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+            <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+            <li class="nav-item ms-lg-3 mt-3 mt-lg-0"><a class="resume-btn" href="resume.html"
+                download="Firoz-Resume.html">Resume â†“</a></li>
+          </ul>
+        </div>
+      </nav>
+
+      <header class="hero">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-7">
+            <span class="status-pill"><span class="status-dot"></span>Available for opportunities</span>
+            <p class="hello mt-4 mb-2">Hello, I'm</p>
+            <h1>Md. Firoz <span class="gradient-text">Ahamed.</span></h1>
+            <p class="hero-role mt-3">Software Developer &amp; Problem Solver</p>
+            <p class="hero-copy mt-3">I design and build fast, accessible digital products that turn ambitious ideas
+              into thoughtful, dependable experiences.</p>
+            <div class="hero-actions d-flex flex-wrap gap-3 mt-4">
+              <a href="#projects" class="btn btn-primary">View my work â†’</a>
+              <a href="resume.html" download="Firoz-Resume.html" class="btn btn-outline-light">Download resume â†“</a>
+            </div>
+            <div class="social-row d-flex align-items-center gap-3 mt-5">
+              <span class="social-label">Find me online</span><span class="social-line"></span>
+              <div class="social d-flex gap-2">
+                <a href="https://github.com/MD-FIROZ-AHAMED" target="_blank" rel="noopener" aria-label="GitHub">GH</a>
+                <a href="mailto:firozkarimkaji840@gmail.com" aria-label="Email">@</a>
+                <a href="https://www.facebook.com/fahim88fi" target="_blank" rel="noopener" aria-label="Facebook">f</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-5">
+            <div class="profile-wrap">
+              <img class="profile-img" src="assets/images/profile.png" alt="Md. Firoz Ahamed, software developer">
+              <div class="float-badge badge-code">&lt;/&gt; Clean code</div>
+              <div class="float-badge badge-scale"><span class="check-circle">âœ“</span><span>5+ Years
+                  <small>Experience</small></span></div>
+            </div>
+          </div>
+        </div>
+        <div class="scroll-indicator" aria-hidden="true"></div>
+      </header>
+    </div>
+  </div>
+
+  <section class="stats">
+    <div class="container">
+      <div class="row text-center g-0">
+        <div class="col-6 col-lg-3 stat"><strong>CSE</strong><span>Student</span></div>
+        <div class="col-6 col-lg-3 stat"><strong>3</strong><span>Projects</span></div>
+        <div class="col-6 col-lg-3 stat"><strong>2025</strong><span>Certificate</span></div>
+        <div class="col-6 col-lg-3 stat"><strong>100%</strong><span>Commitment</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="section-pad">
+    <div class="container">
+      <div class="row g-5 align-items-center">
+        <div class="col-lg-6">
+          <div class="code-card">
+            <div class="code-top"><span class="dot" style="background:#ef4444"></span><span class="dot"
+                style="background:#facc15"></span><span class="dot" style="background:#22c55e"></span><span
+                class="ms-2 text-secondary">developer.js</span></div>
+            <pre><span class="kw">const</span> <span class="var">developer</span> <span class="pun">= {</span>
+  name<span class="pun">:</span> <span class="str">'Md. Firoz Ahamed'</span><span class="pun">,</span>
+  role<span class="pun">:</span> <span class="str">'Software Developer'</span><span class="pun">,</span>
+  loves<span class="pun">: [</span>
+    <span class="str">'clean architecture'</span><span class="pun">,</span>
+    <span class="str">'thoughtful design'</span><span class="pun">,</span>
+    <span class="str">'solving real problems'</span>
+  <span class="pun">],</span>
+  currentlyLearning<span class="pun">:</span> <span class="str">'Always'</span>
+<span class="pun">}</span></pre>
+          </div>
+          <div class="code-badges"><span>â—Ž Driven by curiosity</span><span>âœ¦ Learning every day</span></div>
+        </div>
+        <div class="col-lg-6">
+          <p class="eyebrow eyebrow-line">About Me</p>
+          <h2 class="section-title">More than code.<br><span class="blue">I build with purpose.</span></h2>
+          <p class="lead-muted mt-4">I'm a CSE student and aspiring software developer based in Bangladesh, focused on
+            creating digital products that are intuitive, responsive and dependable. I care about clean structure,
+            performance, and the details users feel even when they don't notice them.</p>
+          <p class="lead-muted">My journey began with a simple question: â€œHow does the web work?â€ That curiosity led me
+            to Python, databases and frontend development. I enjoy translating messy problems into clear, elegant
+            systems.</p>
+          <p class="lead-muted">Outside study, you'll find me exploring new tools, reading about product design, and
+            learning something new every day.</p>
+          <div class="row g-4 mt-2">
+            <div class="col-sm-6">
+              <div class="d-flex gap-3 mini-feature"><span class="icon-tile">â—Ž</span>
+                <div>
+                  <h3>Product-minded</h3>
+                  <p>Business goals guide every technical decision.</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-sm-6">
+              <div class="d-flex gap-3 mini-feature"><span class="icon-tile">âœ¦</span>
+                <div>
+                  <h3>Detail-oriented</h3>
+                  <p>Quality lives in the small, thoughtful choices.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <a href="#contact" class="btn btn-link px-0 mt-4 fw-bold text-decoration-none">Let's work together â†’</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" class="section-pad light-section">
+    <div class="container">
+      <div class="text-center mb-5">
+        <p class="eyebrow">Skills &amp; Education</p>
+        <h2 class="section-title">Tools I use to<br><span class="blue">bring ideas to life.</span></h2>
+        <p class="lead-muted mt-3">A practical toolkit built through learning and building real projects.</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-lg-6">
+          <div class="white-card">
+            <div class="card-head"><span class="icon-tile">&lt;/&gt;</span>
+              <div>
+                <h3>Technical toolkit</h3>
+                <p>My current areas of strength</p>
+              </div>
+            </div>
+            <div class="skill-group">
+              <h4>Expertise</h4>
+              <div class="skill-row"><span>HTML5</span><span>85%</span></div>
+              <div class="progress">
+                <div class="progress-bar" style="width:85%"></div>
+              </div>
+              <div class="skill-row"><span>CSS3</span><span>80%</span></div>
+              <div class="progress">
+                <div class="progress-bar" style="width:80%"></div>
+              </div>
+              <div class="skill-row"><span>Bootstrap</span><span>78%</span></div>
+              <div class="progress">
+                <div class="progress-bar" style="width:78%"></div>
+              </div>
+            </div>
+            <div class="skill-group">
+              <h4>Comfortable</h4>
+              <div class="skill-row"><span>Python</span><span>80%</span></div>
+              <div class="progress">
+                <div class="progress-bar" style="width:80%"></div>
+              </div>
+              <div class="skill-row"><span>JavaScript</span><span>65%</span></div>
+              <div class="progress">
+                <div class="progress-bar" style="width:65%"></div>
+              </div>
+              <div class="skill-row"><span>Responsive Design</span><span>75%</span></div>
+              <div class="progress">
+                <div class="progress-bar" style="width:75%"></div>
+              </div>
+            </div>
+            <div class="skill-group">
+              <h4>Familiar</h4>
+              <div class="skill-row"><span>Database / SQL</span><span>55%</span></div>
+              <div class="progress">
+                <div class="progress-bar" style="width:55%"></div>
+              </div>
+              <div class="skill-row"><span>Git &amp; GitHub</span><span>60%</span></div>
+              <div class="progress">
+                <div class="progress-bar" style="width:60%"></div>
+              </div>
+              <div class="skill-row"><span>Figma</span><span>58%</span></div>
+              <div class="progress">
+                <div class="progress-bar" style="width:58%"></div>
+              </div>
+            </div>
+            <div class="skill-group mb-0">
+              <h4>Tools I work with</h4>
+              <span class="tag">Git</span><span class="tag">Figma</span><span class="tag">VS Code</span><span
+                class="tag">GitHub</span><span class="tag">Chrome DevTools</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-6" id="education">
+          <div class="white-card">
+            <div class="card-head"><span class="icon-tile">â—†</span>
+              <div>
+                <h3>Education</h3>
+                <p>Where the foundation was built</p>
+              </div>
+            </div>
+            <div class="timeline">
+              <div class="timeline-item">
+                <div class="timeline-date">Currently Running</div>
+                <h4>B.Sc. in Computer Science &amp; Engineering</h4>
+                <div class="institution">ZNRF University of Management Science</div>
+                <p>Department of CSE</p>
+              </div>
+              <div class="timeline-item">
+                <div class="timeline-date">2025</div>
+                <h4>Full-Stack Web Development</h4>
+                <div class="institution">Professional Certification</div>
+                <p>Web development concepts, system design, and practical project work.</p>
+              </div>
+              <div class="timeline-item">
+                <div class="timeline-date">Currently Learning</div>
+                <h4>Software Development Course</h4>
+                <div class="institution">Phitron</div>
+                <p>Python, database and frontend development.</p>
+              </div>
+            </div>
+            <div class="info-box"><strong>âœ¦ Continuous learner</strong>
+              <p>Currently exploring frontend development, databases and practical software development.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience" class="section-pad">
+    <div class="container">
+      <div class="text-center mb-5">
+        <p class="eyebrow">Experience</p>
+        <h2 class="section-title">Where I've made<br><span class="blue">an impact.</span></h2>
+        <p class="lead-muted mt-3">Building projects, growing skills, and learning something new at every step.</p>
+      </div>
+      <div class="experience-wrap d-grid gap-4">
+        <article class="experience-card">
+          <span class="initial-tile tile-blue">P</span>
+          <div class="flex-grow-1">
+            <div class="d-flex justify-content-between align-items-start gap-3"><span
+                class="timeline-date">Present</span><span class="current-pill">CURRENT</span></div>
+            <h3>Software Development Learner</h3>
+            <div class="company">Phitron Â· Bangladesh</div>
+            <p class="mt-3">Learning Python, databases and frontend development through structured lessons and practical
+              projects, including this responsive Bootstrap portfolio.</p>
+            <span class="tag">Python</span><span class="tag">Database</span><span class="tag">Bootstrap</span><span
+              class="tag">Frontend</span>
+          </div>
+        </article>
+        <article class="experience-card">
+          <span class="initial-tile tile-purple">F</span>
+          <div class="flex-grow-1">
+            <span class="timeline-date">2025</span>
+            <h3>Full-Stack Web Development</h3>
+            <div class="company">Professional Certification</div>
+            <p class="mt-3">Completed a certificate course covering web development concepts and the foundations of
+              building complete web applications.</p>
+            <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">Bootstrap</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="section-pad projects">
+    <div class="container">
+      <p class="eyebrow eyebrow-line">Selected Work</p>
+      <h2 class="section-title text-white">Projects that solve<br><span class="blue">real problems.</span></h2>
+      <div class="d-flex flex-wrap justify-content-between align-items-center gap-3 mt-3 mb-5">
+        <p class="lead-muted mb-0">A few products I've helped take from idea to launch.</p>
+        <a href="#contact" class="project-link">Start a project â†’</a>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4">
+          <article class="project-card">
+            <div class="project-img-wrap"><a href="project-1.html"><img src="assets/images/project-dashboard.jpg"
+                  alt="Nexus Analytics dashboard"></a><span class="project-number">01</span></div>
+            <div class="project-body">
+              <div class="project-category">SaaS Dashboard</div>
+              <h3>Nexus Analytics</h3>
+              <p>A collaborative analytics platform that turns complex business data into clear, actionable insights.
+              </p>
+              <div class="mb-3"><span class="project-tag">HTML</span><span class="project-tag">CSS</span><span
+                  class="project-tag">Bootstrap</span></div>
+              <a class="project-link" href="project-1.html">Project details â†’</a>
+            </div>
+          </article>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <article class="project-card">
+            <div class="project-img-wrap"><a href="project-2.html"><img src="assets/images/project-fintech.jpg"
+                  alt="Flux Finance mobile app"></a><span class="project-number">02</span></div>
+            <div class="project-body">
+              <div class="project-category">Fintech Platform</div>
+              <h3>Flux Finance</h3>
+              <p>A secure personal finance experience for tracking spending, goals, and investments in one place.</p>
+              <div class="mb-3"><span class="project-tag">HTML</span><span class="project-tag">CSS</span><span
+                  class="project-tag">Bootstrap</span></div>
+              <a class="project-link" href="project-2.html">Project details â†’</a>
+            </div>
+          </article>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <article class="project-card">
+            <div class="project-img-wrap"><a href="project-3.html"><img src="assets/images/project-ai-workspace.jpg"
+                  alt="Clarity AI workspace"></a><span class="project-number">03</span></div>
+            <div class="project-body">
+              <div class="project-category">AI Productivity</div>
+              <h3>Clarity AI</h3>
+              <p>An intelligent writing workspace that helps teams research, draft, and organize knowledge faster.</p>
+              <div class="mb-3"><span class="project-tag">HTML</span><span class="project-tag">CSS</span><span
+                  class="project-tag">Bootstrap</span></div>
+              <a class="project-link" href="project-3.html">Project details â†’</a>
+            </div>
+          </article>
+        </div>
+      </div>
+      <p class="text-center mt-5 mb-0" style="color:#aebfd6">Want to see more? <a class="project-link"
+          href="https://github.com/MD-FIROZ-AHAMED" target="_blank" rel="noopener">Explore my GitHub â†’</a></p>
+    </div>
+  </section>
+
+  <section class="section-pad light-section">
+    <div class="container">
+      <div class="quote-wrap">
+        <div class="quote-mark">â€œ</div>
+        <p class="quote">I believe good software is built with curiosity, clean structure and attention to the small
+          details users feel every day.</p>
+        <div class="d-flex justify-content-center align-items-center gap-3 mt-4 text-start">
+          <span class="avatar">FA</span>
+          <span><strong class="d-block">Md. Firoz Ahamed</strong><span class="text-secondary">CSE Student, ZNRF
+              University</span></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section-pad">
+    <div class="container">
+      <div class="row g-5">
+        <div class="col-lg-6">
+          <p class="eyebrow eyebrow-line">Let's Connect</p>
+          <h2 class="section-title">Have an idea?<br><span class="blue">Let's make it happen.</span></h2>
+          <p class="lead-muted mt-4">I'm always open to discussing product ideas, new opportunities, or the next hard
+            problem. Drop me a message and I'll get back within 24â€“48 hours.</p>
+          <div class="row g-4 mt-3">
+            <div class="col-sm-6">
+              <div class="contact-method"><span class="icon-tile">âœ‰</span>
+                <div><small>Email</small><a href="mailto:firozkarimkaji840@gmail.com">firozkarimkaji840@gmail.com</a>
+                </div>
+              </div>
+            </div>
+            <div class="col-sm-6">
+              <div class="contact-method"><span class="icon-tile">â˜Ž</span>
+                <div><small>Phone</small><a href="tel:+8801886668812">+880 1886-668812</a></div>
+              </div>
+            </div>
+            <div class="col-sm-6">
+              <div class="contact-method"><span class="icon-tile">GH</span>
+                <div><small>GitHub</small><a href="https://github.com/MD-FIROZ-AHAMED" target="_blank"
+                    rel="noopener">MD-FIROZ-AHAMED</a></div>
+              </div>
+            </div>
+            <div class="col-sm-6">
+              <div class="contact-method"><span class="icon-tile">âŒ–</span>
+                <div><small>Location</small><strong>Bangladesh</strong></div>
+              </div>
+            </div>
+          </div>
+          <div class="d-flex align-items-center gap-3 mt-5">
+            <span class="fw-bold">Follow along</span><span class="social-line" style="background:var(--border)"></span>
+            <div class="social d-flex gap-2">
+              <a href="https://github.com/MD-FIROZ-AHAMED" target="_blank" rel="noopener" aria-label="GitHub"
+                style="border-color:var(--border);color:var(--ink)">GH</a>
+              <a href="mailto:firozkarimkaji840@gmail.com" aria-label="Email"
+                style="border-color:var(--border);color:var(--ink)">@</a>
+              <a href="https://www.facebook.com/fahim88fi" target="_blank" rel="noopener" aria-label="Facebook"
+                style="border-color:var(--border);color:var(--ink)">f</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <form class="form-card" action="https://formsubmit.co/firozkarimkaji840@gmail.com" method="POST">
+            <h3>Send me a message</h3>
+            <input type="hidden" name="_subject" value="New message from portfolio website">
+            <input type="hidden" name="_captcha" value="false">
+            <div class="mb-3"><label class="form-label" for="name">Your name</label><input class="form-control"
+                id="name" name="name" type="text" placeholder="e.g. Alex Morgan" required></div>
+            <div class="mb-3"><label class="form-label" for="email">Email address</label><input class="form-control"
+                id="email" name="email" type="email" placeholder="alex@company.com" required></div>
+            <div class="mb-3"><label class="form-label" for="subject">Subject</label><input class="form-control"
+                id="subject" name="subject" type="text" placeholder="What's this about?" required></div>
+            <div class="mb-4"><label class="form-label" for="message">Message</label><textarea class="form-control"
+                id="message" name="message" rows="5" placeholder="Tell me a little about your idea..."
+                required></textarea></div>
+            <button class="btn btn-primary w-100" type="submit">Send message âž¤</button>
+            <p class="text-center text-secondary small mt-3 mb-0">By submitting, you agree to be contacted about your
+              inquiry.</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="row g-5">
+        <div class="col-lg-5 col-md-6">
+          <a class="logo" href="#home"><span>&lt;</span>FA<span>/&gt;</span></a>
+          <p class="mt-3">Building thoughtful digital products, one clean commit at a time.</p>
+          <p class="small">Â© 2026 Md. Firoz Ahamed. All rights reserved.</p>
+        </div>
+        <div class="col-lg-2 col-md-6">
+          <h3>Navigation</h3>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#projects">Projects</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <h3>Get in touch</h3>
+          <ul class="footer-links">
+            <li><a href="mailto:firozkarimkaji840@gmail.com">firozkarimkaji840@gmail.com</a></li>
+            <li><a href="tel:+8801886668812">+880 1886-668812</a></li>
+            <li>Bangladesh</li>
+          </ul>
+        </div>
+        <div class="col-lg-2 col-md-6">
+          <h3>Find me online</h3>
+          <p>Let's stay connected.</p>
+          <div class="social d-flex gap-2">
+            <a href="https://github.com/MD-FIROZ-AHAMED" target="_blank" rel="noopener" aria-label="GitHub">GH</a>
+            <a href="mailto:firozkarimkaji840@gmail.com" aria-label="Email">@</a>
+            <a href="https://www.facebook.com/fahim88fi" target="_blank" rel="noopener" aria-label="Facebook">f</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom d-flex flex-wrap justify-content-between gap-2">
+        <span>Designed with intention. Built with care.</span><a href="#home">Back to top â†‘</a>
+      </div>
+    </div>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
