@@ -1126,6 +1126,30 @@ footer a:hover {
   .badge-scale {
     right: 8px;
   }
+  .profile-wrap {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.75rem;
+  }
+  .float-badge {
+    position: relative;
+    inset: auto;
+  }
+  .badge-code {
+    align-self: flex-start;
+    top: auto;
+    right: auto;
+    bottom: auto;
+    left: auto;
+  }
+  .badge-scale {
+    align-self: flex-end;
+    top: auto;
+    right: auto;
+    bottom: auto;
+    left: auto;
+  }
 
   .experience-card {
     padding: 1.5rem;
@@ -1146,7 +1170,8 @@ footer a:hover {
     line-height: 1.9;
   }
   .hero-stats {
-    margin-top: 2.5rem !important;
+    top: 0;
+    margin-top: 1.6rem !important;
   }
   .hero > .row {
     width: 100%;
@@ -1211,6 +1236,57 @@ footer a:hover {
 }
 
 @media (max-width: 575.98px) {
+  .profile-wrap {
+    max-width: 260px;
+    margin-top: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.65rem;
+  }
+  .float-badge {
+    position: relative;
+    inset: auto;
+    gap: 8px;
+    padding: 9px 10px;
+    border-radius: 12px;
+    font-size: 0.76rem;
+  }
+  .float-badge small {
+    font-size: 0.68rem;
+  }
+  .badge-code {
+    align-self: flex-start;
+  }
+  .code-icon {
+    width: 36px;
+    height: 36px;
+    flex-basis: 36px;
+    font-size: 0.72rem;
+  }
+  .badge-scale {
+    align-self: flex-end;
+    min-width: 132px;
+    gap: 8px;
+    padding: 10px 12px;
+  }
+  .badge-scale > strong {
+    font-size: 1.55rem;
+  }
+  .badge-scale b {
+    font-size: 0.76rem;
+  }
+  .hero-stat {
+    padding: 0.5rem 0.2rem;
+  }
+  .hero-stat > span {
+    font-size: 0.56rem;
+    letter-spacing: 0.035em;
+  }
+  .hero-stats .hero-stat + .hero-stat {
+    border-top: 0;
+    border-left: 1px solid rgba(174, 195, 221, 0.16);
+  }
   .code-card-wrap {
     padding-inline: 0.2rem;
   }
